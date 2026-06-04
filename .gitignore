@@ -1,0 +1,8 @@
+dataset_raw/
+dataset/
+models/
+__pycache__/
+venv/
+*.h5
+*.pyc
+*.zip
