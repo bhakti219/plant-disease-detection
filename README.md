@@ -210,6 +210,22 @@ All training hyperparameters live at the top of `train.py` in the `CONFIG` dict:
 
 ---
 
+## Screnshots
+### Home Page
+<img width="839" height="399" alt="Screenshot 2026-06-04 064930" src="https://github.com/user-attachments/assets/b0f43ad9-2b9c-4ec1-8878-3b030ea46caf" />
+### Disease Detection Result
+<img width="1919" height="822" alt="Screenshot 2026-06-04 065012" src="https://github.com/user-attachments/assets/d4cfa0d5-a538-4500-91f8-a00ee2f38de1" />
+### Grad-CAM Heatmap
+<img width="1919" height="821" alt="Screenshot 2026-06-04 065035" src="https://github.com/user-attachments/assets/718f1513-47e2-4135-bcf3-5717e88c647b" />
+### General Treatment Tips
+<img width="1901" height="819" alt="Screenshot 2026-06-04 065054" src="https://github.com/user-attachments/assets/587017c9-c214-4313-aca5-521c171f5de6" />
+
+
+
+
+
+---
+
 ## Troubleshooting
 
 | Problem | Fix |
